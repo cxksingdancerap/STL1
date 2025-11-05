@@ -14,6 +14,7 @@ Worker& Worker::operator=(const Worker& other) {
 	}
 	this->m_Name = new string(*(other.m_Name));
 	this->m_Salary = new int(*(other.m_Salary));
+	return *this;
 }
 Worker::~Worker() {
 	if (m_Name != nullptr) {
